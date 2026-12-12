@@ -1,0 +1,27 @@
+Delivered-To: my-email@gmail.com
+Received: by 2002:a05:6674:60f:b0:783:348a:e624 with SMTP id pz15csp430737pxc; Fri, 11 Dec 2026 07:15:04 -0800 (PST)
+X-Received: by 2002:a05:6402:ce49:10b0:6ba:7eb0:a289 with SMTP id 4fb4d7f45d1cf-6c16af758a7mr1426419a12.12.1797002104629; Fri, 11 Dec 2026 07:15:04 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797002104; cv=none; d=google.com; s=arc-20260327; b=A7Nrc1asfuh9sJYF2JyG9fjvdUy3vgKjXykmJ46xcfcO8xg4mfh26rBCH13aCjdNeg D3c4KunFosCZZFW6Qj5or9VeJ+An+UG7Ba2WQAjQlhrS6KpXFUwjNxoFXJBxxsZXGxt7 LzhIB/ZSVEwwV2FkYNRqoHH9LPMIn1/R+zuBA2LHHz9FtsL953dNtebgDxigtgt3kata WIb1i7pPNEkQShmmSoXamGCFvqSp8qXD3FnAdbaFyWl4tqxQNy6UMgNxLPxQRvLUBAnc MWsUmgZGM9befALKfG7Pyi0xESfOBjnjtHXcGY5jSOKnIcZEy+SzsAYuFjU6q0SPnvL5 ECNA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=mime-version:feedback-id:reply-to:list-unsubscribe-post :list-unsubscribe:message-id:date:to:from:subject:dkim-signature; bh=sasqz13N0SD9qIclzuX+pv9jOsfp4oG5ifDnjPiHZaU=; fh=wAS/JHiruLcOjOQNCFRKU1U/2cm/mcnvHQwoKA8ObZk=; b=fwljEUFwU9OVY7NiTs+PmA4mrbISflppOToNtYHP6d58QpqK9w/hbUqPfrolM3DKFd 6vtHb12hzLI8E5XZWyXAcatzGCP0iecSTTEaJixWSm1WdzOi5V62w3t+IZLyDr2PfdUn iswasOYenRmigzaMsfCCn6J2Gk11vVVht/Kt0CsHTCJ62WCaais5Rdp2O2TPofV8ckeU +ldK9u96LylkLbLn+38CNXj1cpRPYvHJ9oLUvU41WQThDkJuvach5VOI9KUoELjLnNRS 7zJuCQkqbYwtKcATfD8E43u9c4key4ehQV1YG1Kzh2Io8cERSNwMf53qYx/UwhXKHRP+ DvPQ==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@crm.info-whatschat.com header.s=ga header.b=Vz80rJ8J; spf=pass (google.com: domain of bounce-mail-140kmvzh@crm.info-whatschat.com designates 156.67.37.90 as permitted sender) smtp.mailfrom=bounce-mail-140kmvzh@crm.info-whatschat.com; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=crm.info-whatschat.com
+Return-Path: <bounce-mail-140kmvzh@crm.info-whatschat.com>
+Received: from springfield.ga.cq-mail.net (springfield.ga.cq-mail.net. [156.67.37.90]) by mx.google.com with ESMTPS id 4fb4d7f45d1cf-6c1630340cesi2179695a12.222.2026.12.11.07.15.03 for <my-email@gmail.com> (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128); Fri, 11 Dec 2026 07:15:04 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-mail-140kmvzh@crm.info-whatschat.com designates 156.67.37.90 as permitted sender) client-ip=156.67.37.90;
+Authentication-Results: mx.google.com; dkim=pass header.i=@crm.info-whatschat.com header.s=ga header.b=Vz80rJ8J; spf=pass (google.com: domain of bounce-mail-140kmvzh@crm.info-whatschat.com designates 156.67.37.90 as permitted sender) smtp.mailfrom=bounce-mail-140kmvzh@crm.info-whatschat.com; dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=crm.info-whatschat.com
+DKIM-Signature: a=rsa-sha256; bh=sasqz13N0SD9qIclzuX+pv9jOsfp4oG5ifDnjPiHZaU=; c=relaxed/relaxed; d=crm.info-whatschat.com; h=X-Mailer-Info:Subject:From:To:Date:Received:Message-ID:List-Unsubscribe:List-Unsubscribe-Post:Reply-To:X-Report-Abuse-To:X-TransactionId:Feedback-ID:MIME-Version:Content-Type; s=ga; t=1797002103; v=1; b=Vz80rJ8JweZeFuF2T3X5tM6hitG/8365heOQ9J++69GxiLGi6wHQgnieAHRnwfnGtiwSPvYK 2ICmrfZXgAs38FRMtexf9EG4C8QYeIZbZnerKiE9VEqxkirGpX7DG8hUB9xLQNq4VDlnF+9epNA zXe/2XG8bSR0A1ZVdMEENxSHisc8PoZNsasSJxKwxlHu0obG4moCNDdr5wpSsSM3/iwfZPyGFFo uLIkgXhpN249WhE3YKscybpIATGXMZU87QUYOFA8lUgfNJf8jIdZuzcR2CSyYflb92tECWGbsPO oLJzHUiIcdDPm5oVaGhQ6YD9BKNT5dHwoIk53L4dmTJvg==
+X-Mailer-Info: 10.MXdyZWblRWah9VbslGZ.kmbm92X3hWY0N3YoF2Xjd2afNGbyYTMyETM.Aah J3co5mehdWYkVGQn1WYpxmLj9Wb.gzNxATN5UzM2QTN....
+Subject: Tool01, I noticed your profile
+From: "info-whatschat.com" <service@crm.info-whatschat.com>
+To: my-email@gmail.com
+Date: 11 Dec 2026 15:15:03 -0000
+Received: from 172.16.12.110 by 172.16.72.10 with http; 11 Dec 2026 15:15:03 +0000
+Message-ID: <mid-c504cdf1a4dc08873e384a97cf320bf1@crm.info-whatschat.com>
+List-Unsubscribe: <mailto:unsubscribe-mail-140kmvzh@crm.info-whatschat.com>, <https://unsubscribe.info-whatschat.com/140kmvzh/XAINCwEVBREZHAwTGgQJHxMGBBAIIQ4BBgweTwYbAA%3D%3D>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Reply-To: no-reply-140kmvzh@crm.info-whatschat.com
+X-Report-Abuse-To: abuse@crm.info-whatschat.com
+X-TransactionId: 87105953645
+Feedback-ID: CRMTOOL_22851_EMAIL_9447_EN:info-whatschat.com
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
